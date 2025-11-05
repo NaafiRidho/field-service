@@ -10,13 +10,14 @@ import (
 var Config AppConfig
 
 type AppConfig struct {
-	Port                  int      `json:"port"`
-	AppName               string   `json:"appName"`
-	AppKey                string   `json:"appKey"`
-	SignatureKey          string   `json:"signatureKey"`
-	Database              Database `json:"database"`
-	RateLimiterMaxRequest float64  `json:"rateLimiterMaxRequest"`
-	RateLimiterTimeSecond int      `json:"rateLimiterTimeSecond"`
+	Port                  int             `json:"port"`
+	AppName               string          `json:"appName"`
+	AppKey                string          `json:"appKey"`
+	SignatureKey          string          `json:"signatureKey"`
+	InternalService       InternalService `json:"internalService"`
+	Database              Database        `json:"database"`
+	RateLimiterMaxRequest float64         `json:"rateLimiterMaxRequest"`
+	RateLimiterTimeSecond int             `json:"rateLimiterTimeSecond"`
 }
 
 type Database struct {
